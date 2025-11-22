@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <script defer src="./html,css,js/harshama.js"></script>
+    <link rel="stylesheet" href="./html,css,js/harshama.css">
+</head>
+
+<body>
+    <div class="modal">
+        <form id="loginForm" class="logIn-content animate">
+            <span onclick="document.getElementById('loginForm').style.display='none'" class="close"
+                title="close">&times;</span>
+            <div class="buttonsContainer">
+                <button id="loginButton">Log in</button>
+                <button id="registerButton">Register</button>
+            </div>
+
+            <div id="enter" class="container">
+                <h1>To get to know you,<br> tell us who you are</h1>
+                <label for="fname">שם פרטי</label><br>
+                <input required type="text" id="fname" placeholder="שם פרטי" /><br>
+                <label for="password">סיסמא</label><br>
+                <input required type="password" id="enterPassword" placeholder="סיסמא" /><br>
+                <button id="zzz">submit</button><br />
+            </div>
+            <div id="reg" class="container">
+                <form>
+                    <label for="f_name">שם פרטי</label><br>
+                    <input required type="text" id="f_name" placeholder="שם פרטי" /><br>
+                    <label for="password">סיסמא</label><br>
+                    <input required type="password" id="regPassword" placeholder="סיסמא" /><br>
+                    <label for="password">אימות סיסמא</label><br>
+                    <input required type="password" id="checkPassword" placeholder="אימות סיסמא" /><br>
+                    <label>
+                        <input type="checkbox" checked="checked" name="remember">first time you play the game<br />
+                    </label>
+                    <button id="harshama">submit</button><br />
+                </form>
+            </div>
+
+        </form>
+    </div>
+</body>
+
+</html>

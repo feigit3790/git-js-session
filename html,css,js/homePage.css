@@ -1,0 +1,55 @@
+body{
+    background-image: url('../img/gamification-3d-rendering-concept.jpg');
+    background-size: cover;
+    justify-content: center;
+    align-items: center;
+}
+#ggg{
+    display: flex;
+    width: 30%;
+    height: 40%;
+    background-image: url('../img/3d-render-playing-cards-four-aces.jpg');
+    background-size: cover;
+    align-items: flex-end;
+    box-shadow:1px 1px 20px 3px #000000;
+    justify-content: center;
+    border-radius: 10%;
+}
+#aaa{
+    display: flex;
+    width: 30%;
+    height: 40%;
+    background-image: url('../img/Leonardo_Phoenix_A_vibrant_and_colorful_background_image_featu_0.jpg');
+    background-size: cover;
+    align-items: flex-end;
+    box-shadow:1px 1px 20px 3px #000000;
+    justify-content: center;
+    border-radius: 10%;
+}
+#ddd{
+    display: flex;
+    width: 30%;
+    height: 40%;
+    background-image: url('../img/Screenshot\ 2025-05-05\ 123635.jpg');
+    background-size: cover;
+    align-items: flex-end;
+    box-shadow:1px 1px 20px 3px #000000;
+    justify-content: center;
+    border-radius: 10%;
+}
+
+h1{
+    font-size: 100px;
+    color: rgb(233, 112, 179);
+}
+#aba{
+    width: 80%;
+    height:60em;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    padding: 2em;
+    gap: 3em;
+    margin-left: 10%;
+
+}

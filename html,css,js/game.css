@@ -1,0 +1,13 @@
+
+#as{
+    width: 100%;
+    height:70em;
+    /* background-image:url("../21.jpg"); */
+    background-size: cover;
+    text-align: center;
+    
+}
+#board{
+    padding: 1em;
+    margin: 0.5%;
+}
